@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T16:13:05.669Z",
-  "lastAttemptAt": "2026-11-30T16:13:05.669Z",
-  "nextCheck": "2026-11-30T16:35:00.000Z",
+  "updatedAt": "2026-11-30T16:35:06.428Z",
+  "lastAttemptAt": "2026-11-30T16:35:06.428Z",
+  "nextCheck": "2026-11-30T17:05:00.000Z",
   "alertLevel": "quiet",
   "headline": "No Gulf disturbance in the NHC outlook and no Gulf storm.",
   "gulf": {
@@ -14,10 +14,10 @@
   "storms": [],
   "watchesWarnings": {
     "note": "",
-    "MS": {},
-    "AL": {},
     "LA": {},
-    "FL": {}
+    "AL": {},
+    "FL": {},
+    "MS": {}
   },
   "landfall": null,
   "landfallOccurred": null,
