@@ -1,5 +1,15 @@
 [
   {
+    "ts": "2026-12-28T18:35:04.598Z",
+    "changed": false,
+    "alertLevel": "quiet",
+    "formation7d": null,
+    "pushed": false,
+    "delivery": null,
+    "updated": false,
+    "summary": "(outlook unavailable; previous values carried) No change. No Gulf disturbance in the NHC outlook and no Gulf storm."
+  },
+  {
     "ts": "2026-12-28T18:13:06.612Z",
     "changed": false,
     "alertLevel": "quiet",
@@ -1482,16 +1492,6 @@
   },
   {
     "ts": "2026-12-25T20:35:06.574Z",
-    "changed": false,
-    "alertLevel": "quiet",
-    "formation7d": null,
-    "pushed": false,
-    "delivery": null,
-    "updated": false,
-    "summary": "No change. No Gulf disturbance in the NHC outlook and no Gulf storm."
-  },
-  {
-    "ts": "2026-12-25T20:14:11.897Z",
     "changed": false,
     "alertLevel": "quiet",
     "formation7d": null,
