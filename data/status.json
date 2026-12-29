@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-28T14:35:06.487Z",
-  "lastAttemptAt": "2026-12-29T05:35:06.526Z",
-  "nextCheck": "2026-12-29T06:05:00.000Z",
+  "lastAttemptAt": "2026-12-29T06:13:06.638Z",
+  "nextCheck": "2026-12-29T06:35:00.000Z",
   "alertLevel": "quiet",
   "headline": "No Gulf disturbance in the NHC outlook and no Gulf storm.",
   "gulf": {
@@ -36,7 +36,7 @@
     },
     "landfallWindKt": 90,
     "othersAlerted": [],
-    "downCount": 30,
+    "downCount": 31,
     "vanishedChecks": 0,
     "pending": null
   },
