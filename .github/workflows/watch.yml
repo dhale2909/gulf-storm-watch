@@ -94,4 +94,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
-      - uses: actions/deploy-pages@v4
+      # GitHub sometimes has not registered the just-uploaded files when the deploy asks for them ("No artifacts named
+      # github-pages were found"). Wait and try once more before calling it a failure.
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
